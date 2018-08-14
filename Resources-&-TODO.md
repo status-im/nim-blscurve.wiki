@@ -52,6 +52,6 @@ as those require a CSPRNG, for our usage we need deterministic signatures so we 
   * [Zcash BLS spec](https://github.com/zkcrypto/pairing/tree/master/src/bls12_381#bls12-381-instantiation)
 
   BLS is a particular curve because it is pairing friendly. The key point is that what we call elliptic curve with modulus, is also called elliptic curve over FP (or FQ). FP is an extension field i.e. same operations/rules as normal math, except that everything is modulo the modulus.
-And we also need equation of higher order (FP2 to FP12) which are solved using complex integer numbers.
+And we also need equations of higher order (FP2 to FP12) which are solved using complex integer numbers.
   
   The complex i is called “u” in the Zcash spec.
